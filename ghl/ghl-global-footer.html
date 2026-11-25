@@ -19,6 +19,21 @@
 -->
 
 <!-- Footer -->
+<style>
+footer.footer{padding:48px 0 24px !important}
+footer.footer .footer-grid{grid-template-columns:280px repeat(4,max-content) !important;justify-content:space-between !important;gap:32px 40px !important;margin-bottom:32px !important}
+footer.footer .footer-brand p{max-width:280px !important}
+footer.footer .footer-col ul li a{overflow-wrap:anywhere}
+@media (max-width:1040px){
+footer.footer .footer-grid{grid-template-columns:repeat(4,max-content) !important}
+footer.footer .footer-brand{grid-column:1 / -1 !important}
+footer.footer .footer-brand p{max-width:440px !important}
+}
+@media (max-width:768px){
+footer.footer{padding:40px 0 20px !important}
+footer.footer .footer-grid{grid-template-columns:max-content minmax(0,1fr) !important;justify-content:stretch !important;gap:28px 24px !important}
+}
+</style>
 <footer class="footer">
     <div class="container">
         <div class="footer-grid">
@@ -27,15 +42,17 @@
                 <p>Event photography and videography in Oslo and beyond. Photo and video under one booking, with one point of contact. Reliably delivered.</p>
             </div>
             <div class="footer-col">
-                <!-- [Claude] 2026-08-22: Services dropdown restored for the EN v2 launch. PASTE THIS GLOBAL SECTION ONLY AFTER /services/event-photography-oslo, /services/event-video-oslo, /services/conference-photography-video-oslo and /services are published (they 301 → /404 until then). -->
                 <h4>Services</h4>
                 <ul>
                     <li><a href="https://recapmedia.no/services/event-photography-oslo">Event Photography</a></li>
                     <li><a href="https://recapmedia.no/services/event-video-oslo">Event Videography</a></li>
                     <li><a href="https://recapmedia.no/services/conference-photography-video-oslo">Conference Photo &amp; Video</a></li>
+                    <li><a href="https://recapmedia.no/services/headshots-oslo">Corporate Headshots</a></li>
                     <li><a href="https://recapmedia.no/services">All services</a></li>
                 </ul>
-                <h4 style="margin-top: 20px;">Pages</h4>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
                 <ul>
                     <li><a href="https://recapmedia.no/work">Work</a></li>
                     <li><a href="https://recapmedia.no/about">About</a></li>
@@ -44,15 +61,17 @@
                 </ul>
             </div>
             <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:booking@recapmedia.no">booking@recapmedia.no</a></li>
+                    <li><a href="tel:+4796689356">+47 966 89 356</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
                 <h4>Legal</h4>
                 <ul>
                     <li><a href="https://recapmedia.no/privacy">Privacy Policy</a></li>
                     <li><a href="https://recapmedia.no/terms">Terms of Service</a></li>
-                </ul>
-                <h4 style="margin-top: 20px;">Contact</h4>
-                <ul>
-                    <li><a href="mailto:booking@recapmedia.no">booking@recapmedia.no</a></li>
-                    <li><a href="tel:+4796689356">+47 966 89 356</a></li>
                 </ul>
             </div>
         </div>
